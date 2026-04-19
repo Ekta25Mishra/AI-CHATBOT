@@ -6,7 +6,7 @@ function App() {
   const [socket,setSocket]= useState(null);
 
   const [messages, setMessages] = useState([
-    { id: 1, text: 'Hello! How can I help you today?', sender: 'bot' }
+   /*  { id: 1, text: 'Hello! How can I help you today?', sender: 'bot' } */
   ])
   const [input, setInput] = useState('')
   const [isTyping, setIsTyping] = useState(false)
@@ -38,8 +38,8 @@ function App() {
     
     setMessages([...messages, userMessage])
     socket.emit("ai-message", input)
+    //setIsTyping(true)
     setInput('')
-    /* setIsTyping(true) */
 
 
     /* setTimeout(() => {
